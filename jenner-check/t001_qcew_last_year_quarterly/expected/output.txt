@@ -1,0 +1,36 @@
+                               The FREQ Procedure
+
+                                                                 Cumulative    Cumulative
+Quarter                                Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------------------------------
+1                                              4    100.00            4       100.00
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: bls_us_county_2020
+Observations:  4
+Variables:     15
+
+Variables (in alphabetical order):
+
+  #  Variable           Type    Len  Format    Label
+---  -----------------  ----  -----  --------  -----------------------------------
+  1  aggregation_level  Char      2            Aggregation Level                  
+  2  county             Char      3            County FIPS Code                   
+  3  datatype           Char      1            
+  4  emp_month1          Num      8  BEST12.1  Employment, Month 1                
+  5  emp_month3          Num      8  BEST12.1  Employment, Month 3                
+  6  industry_code      Char    200            Industry Code                      
+  7  n                   Num      8  BEST12.1  Quarterly Number of Establishments
+  8  ownership_code     Char      1            Ownership Code                     
+  9  quarter             Num      3  BEST12.1  Quarter                            
+ 10  size               Char    200            Size Code                          
+ 11  state              Char      2            State FIPS Code                    
+ 12  status_disclosure  Char      1            Status/Disclosure Code
+ 13  total_wage          Num      8  BEST12.1  Total Quarterly Wages              
+ 14  tx_total_wage       Num      8  BEST12.1  Taxable Total Quarterly Wages   
+ 15  year                Num      4  BEST12.1  Year                               
+
+-------------------------------------------------------------------------------
+

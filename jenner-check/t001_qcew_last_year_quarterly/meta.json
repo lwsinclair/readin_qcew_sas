@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_qcew_last_year_quarterly",
+  "source_file": "programs/02.02.bls-last-year-county-files-enb.sas",
+  "source_blob_sha": "177d3c3e0189e793d9db0be6d682a70d5fbde516",
+  "source_commit": "d7c65d681437208e4b69da4a80ecfaa7b43cc181",
+  "tier": "real_data",
+  "notes": "Fixed-width read-in (lrecl 111) of the BLS QCEW .end most-recent-year quarterly county layout; keeps the original length statement, column input map, variable labels, drop=emp_month2 and the county 999->ZZZ recode. Sample data is a 4-record inline ENB .end block (NY/CA counties) substituted for the original unzip pipe; QCEW libname dropped (writes to WORK)."
+}

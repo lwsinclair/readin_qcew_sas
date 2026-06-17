@@ -1,0 +1,103 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+SYMBOLGEN:  Macro variable YR resolves to 2018
+MLOGIC(PIVOT):  Beginning execution.
+SYMBOLGEN:  Macro variable Q resolves to 1
+SYMBOLGEN:  Macro variable Q resolves to 2
+SYMBOLGEN:  Macro variable Q resolves to 3
+SYMBOLGEN:  Macro variable Q resolves to 4
+MPRINT(PIVOT):   quarter=1;
+MPRINT(PIVOT):   if quarter=1 then do;
+MPRINT(PIVOT):   n = n_q1; emp_month1=employ_jan; emp_month3=employ_mar;
+MPRINT(PIVOT):   total_wage=total_wage_q1; output;
+MPRINT(PIVOT):   end;
+MPRINT(PIVOT):   else if quarter=2 then do;
+MPRINT(PIVOT):   n = n_q2; emp_month1=employ_apr; emp_month3=employ_jun;
+MPRINT(PIVOT):   total_wage=total_wage_q2; output;
+MPRINT(PIVOT):   end;
+MPRINT(PIVOT):   else if quarter=3 then do;
+MPRINT(PIVOT):   n = n_q3; emp_month1=employ_jul; emp_month3=employ_sep;
+MPRINT(PIVOT):   total_wage=total_wage_q3; output;
+MPRINT(PIVOT):   end;
+MPRINT(PIVOT):   else if quarter=4 then do;
+MPRINT(PIVOT):   n = n_q4; emp_month1=employ_oct; emp_month3=employ_dec;
+MPRINT(PIVOT):   total_wage=total_wage_q4; output;
+MPRINT(PIVOT):   end;
+MPRINT(PIVOT):   quarter=2;
+MPRINT(PIVOT):   if quarter=1 then do;
+MPRINT(PIVOT):   n = n_q1; emp_month1=employ_jan; emp_month3=employ_mar;
+MPRINT(PIVOT):   total_wage=total_wage_q1; output;
+MPRINT(PIVOT):   end;
+MPRINT(PIVOT):   else if quarter=2 then do;
+MPRINT(PIVOT):   n = n_q2; emp_month1=employ_apr; emp_month3=employ_jun;
+MPRINT(PIVOT):   total_wage=total_wage_q2; output;
+MPRINT(PIVOT):   end;
+MPRINT(PIVOT):   else if quarter=3 then do;
+MPRINT(PIVOT):   n = n_q3; emp_month1=employ_jul; emp_month3=employ_sep;
+MPRINT(PIVOT):   total_wage=total_wage_q3; output;
+MPRINT(PIVOT):   end;
+MPRINT(PIVOT):   else if quarter=4 then do;
+MPRINT(PIVOT):   n = n_q4; emp_month1=employ_oct; emp_month3=employ_dec;
+MPRINT(PIVOT):   total_wage=total_wage_q4; output;
+MPRINT(PIVOT):   end;
+MPRINT(PIVOT):   quarter=3;
+MPRINT(PIVOT):   if quarter=1 then do;
+MPRINT(PIVOT):   n = n_q1; emp_month1=employ_jan; emp_month3=employ_mar;
+MPRINT(PIVOT):   total_wage=total_wage_q1; output;
+MPRINT(PIVOT):   end;
+MPRINT(PIVOT):   else if quarter=2 then do;
+MPRINT(PIVOT):   n = n_q2; emp_month1=employ_apr; emp_month3=employ_jun;
+MPRINT(PIVOT):   total_wage=total_wage_q2; output;
+MPRINT(PIVOT):   end;
+MPRINT(PIVOT):   else if quarter=3 then do;
+MPRINT(PIVOT):   n = n_q3; emp_month1=employ_jul; emp_month3=employ_sep;
+MPRINT(PIVOT):   total_wage=total_wage_q3; output;
+MPRINT(PIVOT):   end;
+MPRINT(PIVOT):   else if quarter=4 then do;
+MPRINT(PIVOT):   n = n_q4; emp_month1=employ_oct; emp_month3=employ_dec;
+MPRINT(PIVOT):   total_wage=total_wage_q4; output;
+MPRINT(PIVOT):   end;
+MPRINT(PIVOT):   quarter=4;
+MPRINT(PIVOT):   if quarter=1 then do;
+MPRINT(PIVOT):   n = n_q1; emp_month1=employ_jan; emp_month3=employ_mar;
+MPRINT(PIVOT):   total_wage=total_wage_q1; output;
+MPRINT(PIVOT):   end;
+MPRINT(PIVOT):   else if quarter=2 then do;
+MPRINT(PIVOT):   n = n_q2; emp_month1=employ_apr; emp_month3=employ_jun;
+MPRINT(PIVOT):   total_wage=total_wage_q2; output;
+MPRINT(PIVOT):   end;
+MPRINT(PIVOT):   else if quarter=3 then do;
+MPRINT(PIVOT):   n = n_q3; emp_month1=employ_jul; emp_month3=employ_sep;
+MPRINT(PIVOT):   total_wage=total_wage_q3; output;
+MPRINT(PIVOT):   end;
+MPRINT(PIVOT):   else if quarter=4 then do;
+MPRINT(PIVOT):   n = n_q4; emp_month1=employ_oct; emp_month3=employ_dec;
+MPRINT(PIVOT):   total_wage=total_wage_q4; output;
+MPRINT(PIVOT):   end;
+NOTE: Option OBS changed to 100.
+NOTE: Option LS changed to 80.
+NOTE: DATA bls_us_county_2018recent
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: Read 4 rows from DATALINES.
+NOTE: Wrote bls_us_county_2018recent (16 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+SYMBOLGEN:  Macro variable YR resolves to 2018
+NOTE: PROC SORT data=bls_us_county_2018recent
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 16 rows from bls_us_county_2018recent.
+NOTE: Wrote bls_us_county_2018recent (16 rows, 12 columns).
+NOTE: PROC SORT statement used.
+SYMBOLGEN:  Macro variable YR resolves to 2018
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_quarter.spec.json
+NOTE: PROC FREQ statement used.
+SYMBOLGEN:  Macro variable YR resolves to 2018
+NOTE: PROC CONTENTS data=bls_us_county_2018recent
+
+NOTE: PROC CONTENTS completed: 16 observations, 12 variables

@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_qcew_county_naicssec_combine",
+  "source_file": "programs/02.04.bls_county_combine.sas",
+  "source_blob_sha": "7901fd944ad29e2ffa7ffe0306046f846028b523",
+  "source_commit": "d7c65d681437208e4b69da4a80ecfaa7b43cc181",
+  "tier": "real_data",
+  "notes": "Concatenation of per-year bls_us_county_YYYY datasets with where=(aggregation_level='74') subset, naicssec derivation, sort and PROC CONTENTS/FREQ from 02.04. Two small post-recode yearly datasets are staged in WORK as inputs. The trailing PROC SQL SELECT UNIQUE listing is omitted (tracked separately)."
+}

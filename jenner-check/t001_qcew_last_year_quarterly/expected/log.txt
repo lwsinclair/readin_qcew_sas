@@ -1,0 +1,31 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+SYMBOLGEN:  Macro variable YEAR resolves to 2020
+SYMBOLGEN:  Macro variable YEAR resolves to 2020
+NOTE: Option OBS changed to 100.
+NOTE: Option LS changed to 80.
+NOTE: DATA bls_us_county_2020
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: Read 4 rows from DATALINES.
+NOTE: Wrote bls_us_county_2020 (4 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+SYMBOLGEN:  Macro variable YEAR resolves to 2020
+NOTE: PROC SORT data=bls_us_county_2020
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 4 rows from bls_us_county_2020.
+NOTE: Wrote bls_us_county_2020 (4 rows, 15 columns).
+NOTE: PROC SORT statement used.
+SYMBOLGEN:  Macro variable YEAR resolves to 2020
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_quarter.spec.json
+NOTE: PROC FREQ statement used.
+SYMBOLGEN:  Macro variable YEAR resolves to 2020
+NOTE: PROC CONTENTS data=bls_us_county_2020
+
+NOTE: PROC CONTENTS completed: 4 observations, 15 variables

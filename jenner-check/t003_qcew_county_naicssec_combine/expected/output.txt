@@ -1,0 +1,42 @@
+County x NAICSSEC file
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: bls_us_county_naicssec
+Observations:  6
+Variables:     9
+
+Variables (in alphabetical order):
+
+  #  Variable           Type    Len  Format    Label
+---  -----------------  ----  -----  --------  -----------------------
+  1  aggregation_level  Char      2            
+  2  all_naics          Char      6            
+  3  county             Char      3            
+  4  naicssec           Char    200            NAICS Sector (naicssec)
+  5  ownership_code     Char      1            
+  6  quarter             Num      8  BEST12.1  
+  7  state              Char      2            
+  8  total_wage          Num      8  BEST12.1  
+  9  year                Num      8  BEST12.1  
+
+-------------------------------------------------------------------------------
+
+County x NAICSSEC file
+
+                               The FREQ Procedure
+
+Table of year by NAICS Sector (naicssec)
+
+year    NAICS Sector (naicssec)    Frequency    Percent    Cumulative    Cumulative
+                                                            Frequency       Percent
+---------------------------------------------------------------------------
+2017    000001                             2     33.33             2        33.33
+2017    102000                             1     16.67             3        50.00
+2018    000001                             2     33.33             5        83.33
+2018    102000                             1     16.67             6       100.00
+
+Total Frequency = 6
+

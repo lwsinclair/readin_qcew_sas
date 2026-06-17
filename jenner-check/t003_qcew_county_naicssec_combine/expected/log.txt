@@ -1,0 +1,60 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: Option LS changed to 80.
+NOTE: DATA bls_us_county_2017
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: Read 4 rows from DATALINES.
+NOTE: Wrote bls_us_county_2017 (4 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA bls_us_county_2018
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: Read 4 rows from DATALINES.
+NOTE: Wrote bls_us_county_2018 (4 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+MLOGIC(MAKE_COUNTY_X_NAICSSEC):  Beginning execution.
+SYMBOLGEN:  Macro variable BLS_START_YEAR resolves to 2017
+SYMBOLGEN:  Macro variable BLS_END_YEAR resolves to 2018
+SYMBOLGEN:  Macro variable YEAR resolves to 2017
+SYMBOLGEN:  Macro variable YEAR resolves to 2018
+MPRINT(MAKE_COUNTY_X_NAICSSEC):   data bls_us_county_naicssec;
+MPRINT(MAKE_COUNTY_X_NAICSSEC):   set
+MPRINT(MAKE_COUNTY_X_NAICSSEC):   bls_us_county_2017(where=(aggregation_level='74'))
+MPRINT(MAKE_COUNTY_X_NAICSSEC):   bls_us_county_2018(where=(aggregation_level='74'))
+MPRINT(MAKE_COUNTY_X_NAICSSEC):   ;
+MPRINT(MAKE_COUNTY_X_NAICSSEC):   naicssec=all_naics;
+MPRINT(MAKE_COUNTY_X_NAICSSEC):   label naicssec = "NAICS Sector (naicssec)";
+MPRINT(MAKE_COUNTY_X_NAICSSEC):   run;
+MPRINT(MAKE_COUNTY_X_NAICSSEC):   proc sort data=bls_us_county_naicssec;
+MPRINT(MAKE_COUNTY_X_NAICSSEC):   by year quarter state county aggregation_level all_naics ownership_code;
+MPRINT(MAKE_COUNTY_X_NAICSSEC):   run;
+NOTE: DATA bls_us_county_naicssec
+
+
+NOTE: Read 4 rows from bls_us_county_2017.
+NOTE: Read 8 rows from bls_us_county_2018.
+NOTE: Wrote bls_us_county_naicssec (6 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=bls_us_county_naicssec
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 6 rows from bls_us_county_naicssec.
+NOTE: Wrote bls_us_county_naicssec (6 rows, 9 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC CONTENTS data=bls_us_county_naicssec
+
+NOTE: PROC CONTENTS completed: 6 observations, 9 variables
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_mosaic_year_naicssec.spec.json
+NOTE: PROC FREQ statement used.

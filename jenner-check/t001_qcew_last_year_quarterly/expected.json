@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-06-17T20:07:11.775074+00:00",
+  "_captured_run_id": "r_019ed731d9f17200ad8ef38a48c18b2d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 4 rows from DATALINES.",
+    "NOTE: Wrote bls_us_county_2020 (4 rows, 15 columns).",
+    "NOTE: Read 4 rows from bls_us_county_2020.",
+    "NOTE: Wrote bls_us_county_2020 (4 rows, 15 columns).",
+    "NOTE: PROC FREQ statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
